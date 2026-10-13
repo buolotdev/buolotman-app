@@ -46,6 +46,6 @@ app.*.map.json
 ios/Flutter/Secrets.xcconfig
 
 # Local secrets and environment files
-.env
-.env.*
 !.env.example
+config.bat
+node_modules
